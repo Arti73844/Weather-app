@@ -2,7 +2,7 @@
 bash
 Copy
 Edit
-git clone https://github.com/your-username/weather-app.git
+copy the repository
 cd weather-app
 2. Get your free API key
 Visit OpenWeatherMap
